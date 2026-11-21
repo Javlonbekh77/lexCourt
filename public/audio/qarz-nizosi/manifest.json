@@ -1,0 +1,207 @@
+{
+  "clerk_rise": {
+    "voice": "clerk",
+    "voiceId": "uz-UZ-SardorNeural",
+    "provider": "edge-tts"
+  },
+  "judge_sit": {
+    "voice": "judge",
+    "voiceId": "uz-UZ-SardorNeural",
+    "provider": "edge-tts"
+  },
+  "judge_open": {
+    "voice": "judge",
+    "voiceId": "uz-UZ-SardorNeural",
+    "provider": "edge-tts"
+  },
+  "judge_attendance": {
+    "voice": "judge",
+    "voiceId": "uz-UZ-SardorNeural",
+    "provider": "edge-tts"
+  },
+  "judge_rights": {
+    "voice": "judge",
+    "voiceId": "uz-UZ-SardorNeural",
+    "provider": "edge-tts"
+  },
+  "judge_statements_p": {
+    "voice": "judge",
+    "voiceId": "uz-UZ-SardorNeural",
+    "provider": "edge-tts"
+  },
+  "judge_statements_d": {
+    "voice": "judge",
+    "voiceId": "uz-UZ-SardorNeural",
+    "provider": "edge-tts"
+  },
+  "ack_1": {
+    "voice": "judge",
+    "voiceId": "uz-UZ-SardorNeural",
+    "provider": "edge-tts"
+  },
+  "ack_2": {
+    "voice": "judge",
+    "voiceId": "uz-UZ-SardorNeural",
+    "provider": "edge-tts"
+  },
+  "ack_3": {
+    "voice": "judge",
+    "voiceId": "uz-UZ-SardorNeural",
+    "provider": "edge-tts"
+  },
+  "ack_4": {
+    "voice": "judge",
+    "voiceId": "uz-UZ-SardorNeural",
+    "provider": "edge-tts"
+  },
+  "def_statement": {
+    "voice": "lawyer",
+    "voiceId": "uz-UZ-MadinaNeural",
+    "provider": "edge-tts"
+  },
+  "judge_evidence": {
+    "voice": "judge",
+    "voiceId": "uz-UZ-SardorNeural",
+    "provider": "edge-tts"
+  },
+  "judge_nowitness": {
+    "voice": "judge",
+    "voiceId": "uz-UZ-SardorNeural",
+    "provider": "edge-tts"
+  },
+  "oath_otabek": {
+    "voice": "judge",
+    "voiceId": "uz-UZ-SardorNeural",
+    "provider": "edge-tts"
+  },
+  "oath_jamshid": {
+    "voice": "judge",
+    "voiceId": "uz-UZ-SardorNeural",
+    "provider": "edge-tts"
+  },
+  "otabek_d1": {
+    "voice": "otabek",
+    "voiceId": "uz-UZ-SardorNeural",
+    "provider": "edge-tts"
+  },
+  "otabek_d2": {
+    "voice": "otabek",
+    "voiceId": "uz-UZ-SardorNeural",
+    "provider": "edge-tts"
+  },
+  "otabek_d3": {
+    "voice": "otabek",
+    "voiceId": "uz-UZ-SardorNeural",
+    "provider": "edge-tts"
+  },
+  "otabek_c1": {
+    "voice": "otabek",
+    "voiceId": "uz-UZ-SardorNeural",
+    "provider": "edge-tts"
+  },
+  "jamshid_d1": {
+    "voice": "jamshid",
+    "voiceId": "uz-UZ-SardorNeural",
+    "provider": "edge-tts"
+  },
+  "jamshid_d2": {
+    "voice": "jamshid",
+    "voiceId": "uz-UZ-SardorNeural",
+    "provider": "edge-tts"
+  },
+  "jamshid_c1": {
+    "voice": "jamshid",
+    "voiceId": "uz-UZ-SardorNeural",
+    "provider": "edge-tts"
+  },
+  "judge_cross_d": {
+    "voice": "judge",
+    "voiceId": "uz-UZ-SardorNeural",
+    "provider": "edge-tts"
+  },
+  "def_cross_otabek": {
+    "voice": "lawyer",
+    "voiceId": "uz-UZ-MadinaNeural",
+    "provider": "edge-tts"
+  },
+  "judge_cross_p": {
+    "voice": "judge",
+    "voiceId": "uz-UZ-SardorNeural",
+    "provider": "edge-tts"
+  },
+  "judge_dismiss": {
+    "voice": "judge",
+    "voiceId": "uz-UZ-SardorNeural",
+    "provider": "edge-tts"
+  },
+  "judge_def_witness": {
+    "voice": "judge",
+    "voiceId": "uz-UZ-SardorNeural",
+    "provider": "edge-tts"
+  },
+  "def_call_jamshid": {
+    "voice": "lawyer",
+    "voiceId": "uz-UZ-MadinaNeural",
+    "provider": "edge-tts"
+  },
+  "judge_debate_p": {
+    "voice": "judge",
+    "voiceId": "uz-UZ-SardorNeural",
+    "provider": "edge-tts"
+  },
+  "judge_debate_d": {
+    "voice": "judge",
+    "voiceId": "uz-UZ-SardorNeural",
+    "provider": "edge-tts"
+  },
+  "def_debate": {
+    "voice": "lawyer",
+    "voiceId": "uz-UZ-MadinaNeural",
+    "provider": "edge-tts"
+  },
+  "judge_closing_p": {
+    "voice": "judge",
+    "voiceId": "uz-UZ-SardorNeural",
+    "provider": "edge-tts"
+  },
+  "judge_closing_d": {
+    "voice": "judge",
+    "voiceId": "uz-UZ-SardorNeural",
+    "provider": "edge-tts"
+  },
+  "def_closing": {
+    "voice": "lawyer",
+    "voiceId": "uz-UZ-MadinaNeural",
+    "provider": "edge-tts"
+  },
+  "judge_timeup": {
+    "voice": "judge",
+    "voiceId": "uz-UZ-SardorNeural",
+    "provider": "edge-tts"
+  },
+  "judge_retire": {
+    "voice": "judge",
+    "voiceId": "uz-UZ-SardorNeural",
+    "provider": "edge-tts"
+  },
+  "clerk_rise2": {
+    "voice": "clerk",
+    "voiceId": "uz-UZ-SardorNeural",
+    "provider": "edge-tts"
+  },
+  "verdict_p": {
+    "voice": "judge",
+    "voiceId": "uz-UZ-SardorNeural",
+    "provider": "edge-tts"
+  },
+  "verdict_d": {
+    "voice": "judge",
+    "voiceId": "uz-UZ-SardorNeural",
+    "provider": "edge-tts"
+  },
+  "judge_close": {
+    "voice": "judge",
+    "voiceId": "uz-UZ-SardorNeural",
+    "provider": "edge-tts"
+  }
+}

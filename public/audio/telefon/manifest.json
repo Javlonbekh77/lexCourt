@@ -1,0 +1,298 @@
+{
+  "nar_1": {
+    "hash": "89d6810cdb40",
+    "voice": "narrator",
+    "durationMs": 13340
+  },
+  "nar_3": {
+    "hash": "3ea188a78704",
+    "voice": "narrator",
+    "durationMs": 13460
+  },
+  "nar_2": {
+    "hash": "8e65510c1ef6",
+    "voice": "narrator",
+    "durationMs": 10180
+  },
+  "nar_4": {
+    "hash": "19530fd09e66",
+    "voice": "narrator",
+    "durationMs": 10640
+  },
+  "nar_5": {
+    "hash": "25d2f3d1cb99",
+    "voice": "narrator",
+    "durationMs": 9180
+  },
+  "clerk_rise": {
+    "hash": "749dcf72c66c",
+    "voice": "clerk",
+    "durationMs": 2550
+  },
+  "judge_sit": {
+    "hash": "6264ff7d87db",
+    "voice": "judge",
+    "durationMs": 860
+  },
+  "judge_open": {
+    "hash": "5e4655d7372a",
+    "voice": "judge",
+    "durationMs": 16850
+  },
+  "judge_attendance": {
+    "hash": "6ae5edda7c84",
+    "voice": "judge",
+    "durationMs": 11520
+  },
+  "judge_rights": {
+    "hash": "71d6ff9f688e",
+    "voice": "judge",
+    "durationMs": 18630
+  },
+  "judge_statements_p": {
+    "hash": "3ca5e91afe49",
+    "voice": "judge",
+    "durationMs": 8710
+  },
+  "judge_statements_d": {
+    "hash": "3b45e13064f9",
+    "voice": "judge",
+    "durationMs": 2890
+  },
+  "ack_1": {
+    "hash": "e3ffd76087d8",
+    "voice": "judge",
+    "durationMs": 4860
+  },
+  "ack_2": {
+    "hash": "cf65b0a94309",
+    "voice": "judge",
+    "durationMs": 2710
+  },
+  "ack_3": {
+    "hash": "a0b067659319",
+    "voice": "judge",
+    "durationMs": 3080
+  },
+  "ack_4": {
+    "hash": "2276dcbf529e",
+    "voice": "judge",
+    "durationMs": 1250
+  },
+  "judge_evidence": {
+    "hash": "bf3195bbac29",
+    "voice": "judge",
+    "durationMs": 9870
+  },
+  "judge_nowitness": {
+    "hash": "d54698160d66",
+    "voice": "judge",
+    "durationMs": 2870
+  },
+  "oath_bobur": {
+    "hash": "f94f27a1be9e",
+    "voice": "judge",
+    "durationMs": 14170
+  },
+  "def_statement": {
+    "hash": "79191a53d60b",
+    "voice": "lawyer",
+    "provider": "elevenlabs",
+    "voiceId": "EXAVITQu4vr4xnSDxMaL"
+  },
+  "oath_manuel": {
+    "hash": "bcada9353d19",
+    "voice": "judge",
+    "provider": "elevenlabs",
+    "voiceId": "pNInz6obpgDQGcFmaJgB"
+  },
+  "oath_malika": {
+    "hash": "0e4d8f391e20",
+    "voice": "judge",
+    "provider": "elevenlabs",
+    "voiceId": "pNInz6obpgDQGcFmaJgB"
+  },
+  "bobur_d1": {
+    "hash": "466936805a9d",
+    "voice": "bobur",
+    "provider": "elevenlabs",
+    "voiceId": "ErXwobaYiN019PkySvjV"
+  },
+  "bobur_d2": {
+    "hash": "634cf4c31ac8",
+    "voice": "bobur",
+    "provider": "elevenlabs",
+    "voiceId": "ErXwobaYiN019PkySvjV"
+  },
+  "bobur_d3": {
+    "hash": "2d618f4fc06e",
+    "voice": "bobur",
+    "provider": "elevenlabs",
+    "voiceId": "ErXwobaYiN019PkySvjV"
+  },
+  "bobur_c1": {
+    "hash": "9447e5cd75b1",
+    "voice": "bobur",
+    "provider": "elevenlabs",
+    "voiceId": "ErXwobaYiN019PkySvjV"
+  },
+  "manuel_d1": {
+    "hash": "c8e27024250c",
+    "voice": "manuel",
+    "provider": "elevenlabs",
+    "voiceId": "VR6AewLTigWG4xSOukaG"
+  },
+  "manuel_d2": {
+    "hash": "c58d90e520bc",
+    "voice": "manuel",
+    "provider": "elevenlabs",
+    "voiceId": "VR6AewLTigWG4xSOukaG"
+  },
+  "manuel_d3": {
+    "hash": "6425e2366c90",
+    "voice": "manuel",
+    "provider": "elevenlabs",
+    "voiceId": "VR6AewLTigWG4xSOukaG"
+  },
+  "manuel_c1": {
+    "hash": "2ff27c2ff131",
+    "voice": "manuel",
+    "provider": "elevenlabs",
+    "voiceId": "VR6AewLTigWG4xSOukaG"
+  },
+  "judge_cross_d": {
+    "hash": "f3b1be99cf76",
+    "voice": "judge",
+    "provider": "elevenlabs",
+    "voiceId": "pNInz6obpgDQGcFmaJgB"
+  },
+  "def_cross_bobur": {
+    "hash": "5d11c1f8e6b6",
+    "voice": "lawyer",
+    "provider": "elevenlabs",
+    "voiceId": "EXAVITQu4vr4xnSDxMaL"
+  },
+  "def_cross_manuel": {
+    "hash": "87929378a5b7",
+    "voice": "lawyer",
+    "provider": "elevenlabs",
+    "voiceId": "EXAVITQu4vr4xnSDxMaL"
+  },
+  "judge_dismiss": {
+    "hash": "1dc2ffb8925d",
+    "voice": "judge",
+    "provider": "elevenlabs",
+    "voiceId": "pNInz6obpgDQGcFmaJgB"
+  },
+  "judge_def_witness": {
+    "hash": "63a384020bfd",
+    "voice": "judge",
+    "provider": "elevenlabs",
+    "voiceId": "pNInz6obpgDQGcFmaJgB"
+  },
+  "def_call_malika": {
+    "hash": "c114e05c1fdf",
+    "voice": "lawyer",
+    "provider": "elevenlabs",
+    "voiceId": "EXAVITQu4vr4xnSDxMaL"
+  },
+  "def_q_malika1": {
+    "hash": "6e78b86d43a6",
+    "voice": "lawyer",
+    "provider": "elevenlabs",
+    "voiceId": "EXAVITQu4vr4xnSDxMaL"
+  },
+  "malika_d1": {
+    "hash": "f60827ccd8de",
+    "voice": "malika",
+    "provider": "elevenlabs",
+    "voiceId": "FGY2WhTYpPnrIDTdsKH5"
+  },
+  "def_q_malika2": {
+    "hash": "8bba3967d451",
+    "voice": "lawyer",
+    "provider": "elevenlabs",
+    "voiceId": "EXAVITQu4vr4xnSDxMaL"
+  },
+  "malika_d2": {
+    "hash": "fb68ac663800",
+    "voice": "malika",
+    "provider": "elevenlabs",
+    "voiceId": "FGY2WhTYpPnrIDTdsKH5"
+  },
+  "malika_d3": {
+    "hash": "56506998e0ba",
+    "voice": "malika",
+    "provider": "elevenlabs",
+    "voiceId": "FGY2WhTYpPnrIDTdsKH5"
+  },
+  "judge_cross_p": {
+    "hash": "c680094bd196",
+    "voice": "judge",
+    "provider": "elevenlabs",
+    "voiceId": "pNInz6obpgDQGcFmaJgB"
+  },
+  "malika_c1": {
+    "hash": "b99387d2da75",
+    "voice": "malika",
+    "provider": "elevenlabs",
+    "voiceId": "FGY2WhTYpPnrIDTdsKH5"
+  },
+  "judge_debate_p": {
+    "hash": "2e5d6781c39e",
+    "voice": "judge",
+    "provider": "elevenlabs",
+    "voiceId": "pNInz6obpgDQGcFmaJgB"
+  },
+  "judge_debate_d": {
+    "hash": "2d7790335b99",
+    "voice": "judge",
+    "provider": "elevenlabs",
+    "voiceId": "pNInz6obpgDQGcFmaJgB"
+  },
+  "def_debate": {
+    "hash": "e320a54a9ebe",
+    "voice": "lawyer",
+    "provider": "elevenlabs",
+    "voiceId": "EXAVITQu4vr4xnSDxMaL"
+  },
+  "judge_closing_p": {
+    "hash": "83dce9976b40",
+    "voice": "judge",
+    "provider": "elevenlabs",
+    "voiceId": "pNInz6obpgDQGcFmaJgB"
+  },
+  "judge_closing_d": {
+    "hash": "3e0f2d90c9bb",
+    "voice": "judge",
+    "provider": "elevenlabs",
+    "voiceId": "pNInz6obpgDQGcFmaJgB"
+  },
+  "def_closing": {
+    "hash": "6264a3ad3c70",
+    "voice": "lawyer",
+    "provider": "elevenlabs",
+    "voiceId": "EXAVITQu4vr4xnSDxMaL"
+  },
+  "judge_timeup": {
+    "hash": "d37c083a4271",
+    "voice": "judge",
+    "provider": "elevenlabs",
+    "voiceId": "pNInz6obpgDQGcFmaJgB"
+  },
+  "judge_retire": {
+    "voice": "judge",
+    "provider": "gemini",
+    "voiceName": "Puck"
+  },
+  "verdict_d": {
+    "voice": "judge",
+    "provider": "gemini",
+    "voiceName": "Puck"
+  },
+  "judge_close": {
+    "voice": "judge",
+    "provider": "gemini",
+    "voiceName": "Puck"
+  }
+}

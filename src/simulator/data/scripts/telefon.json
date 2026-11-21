@@ -1,0 +1,87 @@
+{
+  "caseId": "telefon",
+  "voices": {
+    "judge": { "voiceId": "voice_ba303813-3023-48aa-a454-4b5705669d35", "speed": 0.95, "label": "Jasur — Noir" },
+    "lawyer": { "voiceId": "voice_01J9NEUTRAL0000000000000001", "speed": 1.08, "label": "Gulnoza" },
+    "clerk": { "voiceId": "voice_fa56cecf-9b0b-45ba-9ec3-494efb5b301f", "speed": 1.0, "label": "Javohir" },
+    "bobur": { "voiceId": "voice_2QZX3LFMkNO0lNyrOZ-WwJxK", "speed": 1.0, "label": "Xurshid" },
+    "manuel": { "voiceId": "voice_M-p5iz9z_kPWNm_C0cFqbC6X", "speed": 1.02, "label": "Abdulhay Otaxo'jayev" },
+    "malika": { "voiceId": "voice_4ef06e6b-2229-4023-ad66-c2a7a2b736ff", "speed": 1.0, "label": "Madina" },
+    "narrator": { "voiceId": "voice_8bae02c6-d078-4757-9d62-0fce6da23cf7", "speed": 1.0, "label": "Amir" }
+  },
+  "lines": {
+    "nar_1": { "voice": "narrator", "text": "Birinchi sentabr kuni Sardor Aliyev Toshkentdagi «TexnoMarket» do'konidan to'rt million ikki yuz ming so'mga yangi smartfon sotib oldi. Xarid paytida do'sti Manuel u bilan birga edi." },
+    "nar_2": { "voice": "narrator", "text": "Oradan o'n kun o'tib, telefon kuniga bir necha marta o'z-o'zidan o'chib qola boshladi. Sardor telefonni qutisi va cheki bilan do'konga olib keldi." },
+    "nar_3": { "voice": "narrator", "text": "Do'kon menejeri telefon burchagidagi kichik tirnalishni ko'rsatib, buni foydalanuvchi aybi deb baholadi va pulni qaytarishni rad etdi. Ammo rasmiy tekshiruv dalolatnomasi tuzilmadi." },
+    "nar_4": { "voice": "narrator", "text": "Sardor mustaqil servis markaziga murojaat qildi. Muhandis quvvat boshqaruvi mikrosxemasida zavod nuqsoni borligini yozma xulosada tasdiqladi." },
+    "nar_5": { "voice": "narrator", "text": "Endi ish sudda. Siz Sardorning vakilisiz. Vazifangiz — nuqson zavod nuqsoni ekanini va do'kon qonunni buzganini sudga isbotlash." },
+
+    "clerk_rise": { "voice": "clerk", "text": "Hammani tik turishga so'rayman! Sud kelmoqda!" },
+    "judge_sit": { "voice": "judge", "text": "O'tiring." },
+    "judge_open": { "voice": "judge", "text": "Sud majlisi ochiq deb e'lon qilinadi. Bugun Sardor Aliyevning «TexnoMarket» mas'uliyati cheklangan jamiyatiga nisbatan sifatsiz tovar uchun to'langan pulni undirish to'g'risidagi da'vosi ko'riladi." },
+    "judge_attendance": { "voice": "judge", "text": "Tomonlar sud majlisiga kelgan. Da'vogar ham, javobgar ham vakillari orqali ishtirok etmoqda. Guvohlar zaldan tashqarida kutishmoqda." },
+    "judge_rights": { "voice": "judge", "text": "Tomonlarga protsessual huquqlari tushuntiriladi: dalil taqdim etish, guvoh chaqirish, savol berish va e'tiroz bildirish huquqingiz bor. Sud tarkibiga rad qilish bo'yicha arizalar yo'q. Ishni mazmunan ko'rishga o'tamiz." },
+    "judge_statements_p": { "voice": "judge", "text": "Tomonlarning tushuntirishlarini tinglaymiz. Da'vogar vakili, so'z sizga. Vaqtingiz — bir yarim daqiqa." },
+    "judge_statements_d": { "voice": "judge", "text": "Javobgar vakili, sizni tinglaymiz." },
+
+    "ack_1": { "voice": "judge", "text": "Rahmat. Sud da'vogar tomonining pozitsiyasini qayd etdi." },
+    "ack_2": { "voice": "judge", "text": "Sud sizni eshitdi. Davom etamiz." },
+    "ack_3": { "voice": "judge", "text": "Tushunarli. Bayonnomaga kiritildi." },
+    "ack_4": { "voice": "judge", "text": "Qabul qilindi." },
+
+    "def_statement": { "voice": "lawyer", "text": "Hurmatli sud! «TexnoMarket» da'voni tan olmaydi. Telefon do'konga qaytarilganda korpus burchagida aniq tirnalgan iz bor edi — bu zarba belgisi. Kafolat shartlarida ochiq yozilgan: mexanik shikast bo'lsa, kafolat amal qilmaydi. Da'vogar keltirgan servis xulosasi esa mustaqil emas: markazni da'vogarning o'zi tanlagan va pulini ham o'zi to'lagan. Shu sababli da'voni rad etishingizni so'raymiz." },
+
+    "judge_evidence": { "voice": "judge", "text": "Dalillarni tekshirish va guvohlarni so'roq qilishga o'tamiz. Da'vogar vakili, guvohingizni chaqirishingiz mumkin." },
+    "judge_nowitness": { "voice": "judge", "text": "Guvoh chaqirilmadi. Davom etamiz." },
+    "oath_bobur": { "voice": "judge", "text": "Guvoh Bobur Rahimov, minbarga chiqing. Siz bila turib yolg'on ko'rsatma berganlik uchun javobgarlik haqida ogohlantirilasiz. Da'vogar vakili, savollaringizni bering." },
+    "oath_manuel": { "voice": "judge", "text": "Guvoh Manuel Karimov, minbarga chiqing. Siz bila turib yolg'on ko'rsatma berganlik uchun javobgarlik haqida ogohlantirilasiz. Da'vogar vakili, savollaringizni bering." },
+    "oath_malika": { "voice": "judge", "text": "Guvoh Malika Yusupova, minbarga chiqing. Siz bila turib yolg'on ko'rsatma berganlik uchun javobgarlik haqida ogohlantirilasiz. Javobgar vakili, savollaringizni bering." },
+
+    "bobur_d1": { "voice": "bobur", "text": "Men Bobur Rahimov, mustaqil servis markazida sakkiz yildan beri muhandis bo'lib ishlayman. Bu telefonni o'n oltinchi sentabr kuni shaxsan o'zim tekshirganman." },
+    "bobur_d2": { "voice": "bobur", "text": "Telefonni ochganimda quvvat boshqaruvi mikrosxemasi qizib, kuchlanishni o'zi uzib qo'yayotganini aniqladim. Bu tipik zavod nuqsoni. Suyuqlik indikatori toza edi, ichki qismlarda zarba izi yo'q." },
+    "bobur_d3": { "voice": "bobur", "text": "Korpusdagi uch millimetrlik tirnalish faqat tashqi qoplamada. U mikrosxemaga yetib bormaydi va bunday nosozlikni keltirib chiqara olmaydi. Bunga to'liq ishonchim komil." },
+    "bobur_c1": { "voice": "bobur", "text": "Ha, xaridor bizga o'zi murojaat qilgan va xizmat haqini to'lagan. Ishlab chiqaruvchining rasmiy sertifikati yo'q, bu to'g'ri. Lekin diagnostika standart usulda o'tkazilgan va xulosamning har bir bandi uchun javob beraman." },
+
+    "manuel_d1": { "voice": "manuel", "text": "Men Manuel Karimov, Sardorning do'stiman. Birinchi sentabr kuni telefonni sotib olayotganda do'konda u bilan birga edim." },
+    "manuel_d2": { "voice": "manuel", "text": "Telefon muhrlangan, yangi qutidan olindi. Sotuvchi uni bizning ko'z oldimizda ochdi. Hech qanday tirnalish yo'q edi." },
+    "manuel_d3": { "voice": "manuel", "text": "Keyingi kunlarda Sardor telefonni doim g'ilofda olib yurardi. Bir kuni kechqurun telefon uning qo'lida turganida o'z-o'zidan o'chib qolganini o'zim ko'rdim." },
+    "manuel_c1": { "voice": "manuel", "text": "Yo'q, har kuni birga emasdim. Tirnalish qachon paydo bo'lganini aniq bilmayman. Lekin Sardorning telefonni tushirganini hech qachon ko'rmaganman." },
+
+    "judge_cross_d": { "voice": "judge", "text": "Javobgar vakili, qarshi so'roq uchun savolingiz bormi?" },
+    "def_cross_bobur": { "voice": "lawyer", "text": "Bobur aka, aniq javob bering: servis markazingizni da'vogarning o'zi tanlaganmi, xizmat haqini u to'laganmi? Va markazingizda ishlab chiqaruvchining rasmiy sertifikati bormi?" },
+    "def_cross_manuel": { "voice": "lawyer", "text": "Manuel, siz da'vogarning yaqin do'stisiz. Ayting-chi, o'sha o'n kun davomida telefon bilan doim birga bo'lganmisiz? Tirnalish qachon paydo bo'lganini bilasizmi?" },
+    "judge_dismiss": { "voice": "judge", "text": "Rahmat, guvoh. O'z joyingizga o'tishingiz mumkin." },
+
+    "judge_def_witness": { "voice": "judge", "text": "Javobgar vakili, guvohingizni chaqirishingiz mumkin." },
+    "def_call_malika": { "voice": "lawyer", "text": "Hurmatli sud, javobgar tomoni guvoh sifatida do'kon menejeri Malika Yusupovani chaqiradi." },
+    "def_q_malika1": { "voice": "lawyer", "text": "Malika opa, telefon do'konga qaytarilganda uning holatini sudga tasvirlab bering." },
+    "malika_d1": { "voice": "malika", "text": "Men «TexnoMarket» do'konida to'rt yildan beri menejerman. Telefonni qabul qilganimda korpusining burchagida aniq tirnalish bor edi. Tajribamizda bu odatda telefon tushib ketganini bildiradi." },
+    "def_q_malika2": { "voice": "lawyer", "text": "Do'kon xaridorga tekshiruv o'tkazishni taklif qilganmi?" },
+    "malika_d2": { "voice": "malika", "text": "Ha, men xaridorga telefonni texnik tekshiruvga qoldirishni taklif qildim. Lekin u rozi bo'lmadi va telefonni olib ketdi." },
+    "malika_d3": { "voice": "malika", "text": "Kafolat shartlari har bir xaridorga tushuntiriladi. Mexanik shikast bo'lsa, biz kafolat bo'yicha almashtira olmaymiz." },
+    "judge_cross_p": { "voice": "judge", "text": "Da'vogar vakili, qarshi so'roq uchun savolingiz bormi?" },
+    "malika_c1": { "voice": "malika", "text": "Yo'q... telefonni ochib ko'rmaganman, faqat tashqi tomondan qaradim. Tekshiruv dalolatnomasi ham tuzilmagan. Taklifimiz og'zaki edi." },
+
+    "judge_debate_p": { "voice": "judge", "text": "Sud muhokamasiga o'tamiz. Da'vogar vakili, so'z sizga. Vaqtingiz — bir daqiqa." },
+    "judge_debate_d": { "voice": "judge", "text": "Javobgar vakili, javobingiz." },
+    "def_debate": { "voice": "lawyer", "text": "Hurmatli sud! Da'vogarning asosiy dalili — bitta servis markazining xulosasi. Ammo guvoh Bobur Rahimovning o'zi markazning rasmiy sertifikati yo'qligini tan oldi. Tirnalish qachon paydo bo'lganini esa hech kim aniq aytib bera olmadi. Mustaqil sud ekspertizasisiz zavod nuqsoni isbotlangan deb bo'lmaydi." },
+
+    "judge_closing_p": { "voice": "judge", "text": "Tomonlarga yakuniy so'z beriladi. Da'vogar vakili, qisqa va aniq bo'ling. Vaqtingiz — qirq besh soniya." },
+    "judge_closing_d": { "voice": "judge", "text": "Javobgar vakili, yakuniy so'z." },
+    "def_closing": { "voice": "lawyer", "text": "Hurmatli sud! Kafolat — bu cheksiz majburiyat emas. Korpusda shikast izi bor, da'vogar esa do'kon taklif qilgan tekshiruvdan bosh tortdi. «TexnoMarket» qonuniy harakat qildi. Da'voni rad etishingizni so'raymiz." },
+
+    "judge_timeup": { "voice": "judge", "text": "Vaqt tugadi." },
+    "judge_retire": { "voice": "judge", "text": "Tomonlar tinglandi. Sud hal qiluv qarorini chiqarish uchun maslahatxonaga chiqadi." },
+    "clerk_rise2": { "voice": "clerk", "text": "Hammani tik turishga so'rayman!" },
+    "verdict_p": { "voice": "judge", "text": "O'zbekiston Respublikasi nomidan. Sud ish materiallarini, tomonlarning tushuntirishlarini va guvohlarning ko'rsatmalarini o'rganib chiqdi. Kafolat muddatida tovarda nuqson aniqlangan. Javobgar nuqson xaridor aybi bilan yuzaga kelganini isbotlay olmadi: tekshiruv dalolatnomasi tuzilmagan, guvoh Malika Yusupova telefonni ochib ko'rmaganini tan oldi. Sud qaror qiladi: da'vo qanoatlantirilsin. «TexnoMarket» mas'uliyati cheklangan jamiyatidan Sardor Aliyev foydasiga telefon narxi — to'rt million ikki yuz ming so'm undirilsin. Ma'naviy zarar besh yuz ming so'm miqdorida qoplansin." },
+    "verdict_d": { "voice": "judge", "text": "O'zbekiston Respublikasi nomidan. Sud ish materiallarini, tomonlarning tushuntirishlarini va guvohlarning ko'rsatmalarini o'rganib chiqdi. Da'vogar tomoni nuqsonning zavod nuqsoni ekanini yetarli darajada asoslab bera olmadi: dalillar va guvohlarga berilgan savollar ishonchli zanjir hosil qilmadi. Sud qaror qiladi: da'vo rad etilsin. Tomonlar qonunda belgilangan muddatda apellyatsiya shikoyati berishlari mumkin." },
+    "judge_close": { "voice": "judge", "text": "Hal qiluv qarori e'lon qilindi. Sud majlisi yopiq deb e'lon qilinadi." },
+
+    "test_judge": { "voice": "judge", "text": "Sud majlisi ochiq deb e'lon qilinadi." },
+    "test_lawyer": { "voice": "lawyer", "text": "Sud majlisi ochiq deb e'lon qilinadi." },
+    "test_clerk": { "voice": "clerk", "text": "Sud majlisi ochiq deb e'lon qilinadi." },
+    "test_bobur": { "voice": "bobur", "text": "Sud majlisi ochiq deb e'lon qilinadi." },
+    "test_malika": { "voice": "malika", "text": "Sud majlisi ochiq deb e'lon qilinadi." },
+    "test_narrator": { "voice": "narrator", "text": "Sud majlisi ochiq deb e'lon qilinadi." }
+  }
+}

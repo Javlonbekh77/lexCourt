@@ -1,0 +1,43 @@
+/*
+ * 3D sud simulyatori stillari. Tailwind (v3) asosiy globals.css orqali ulanadi,
+ * bu yerda faqat simulyatorga xos klasslar.
+ */
+
+.sim-root {
+  font-family: "Inter", "Poppins", system-ui, sans-serif;
+  color: #f3eadb;
+  background: #120c07;
+}
+
+/* Minimalist panel: tekis, shaffof qora, ingichka chegara */
+.sim-root .glass {
+  background: rgba(14, 11, 8, 0.86);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.sim-root .scroll-thin::-webkit-scrollbar {
+  width: 6px;
+}
+.sim-root .scroll-thin::-webkit-scrollbar-track {
+  background: transparent;
+}
+.sim-root .scroll-thin::-webkit-scrollbar-thumb {
+  background: rgba(217, 178, 95, 0.3);
+  border-radius: 6px;
+}
+
+@keyframes sim-pulse-ring {
+  0% { box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.35); }
+  100% { box-shadow: 0 0 0 12px rgba(239, 68, 68, 0); }
+}
+.sim-root .recording-pulse {
+  animation: sim-pulse-ring 1.2s ease-out infinite;
+}
+
+@keyframes sim-fade-up {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.sim-root .fade-up {
+  animation: sim-fade-up 0.25s ease-out both;
+}
