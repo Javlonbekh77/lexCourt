@@ -112,16 +112,26 @@
     }
   },
   "oath_manuel": {
-    "hash": "bcada9353d19",
     "voice": "judge",
-    "provider": "elevenlabs",
-    "voiceId": "pNInz6obpgDQGcFmaJgB"
+    "provider": "edge-tts",
+    "model": "uz-UZ-SardorNeural",
+    "settings": {
+      "voice": "uz-UZ-SardorNeural",
+      "rate": "-6%",
+      "pitch": "-10Hz",
+      "volume": "+10%"
+    }
   },
   "oath_malika": {
-    "hash": "0e4d8f391e20",
     "voice": "judge",
-    "provider": "elevenlabs",
-    "voiceId": "pNInz6obpgDQGcFmaJgB"
+    "provider": "edge-tts",
+    "model": "uz-UZ-SardorNeural",
+    "settings": {
+      "voice": "uz-UZ-SardorNeural",
+      "rate": "-6%",
+      "pitch": "-10Hz",
+      "volume": "+10%"
+    }
   },
   "bobur_d1": {
     "voice": "bobur",
@@ -212,10 +222,15 @@
     }
   },
   "judge_cross_d": {
-    "hash": "f3b1be99cf76",
     "voice": "judge",
-    "provider": "elevenlabs",
-    "voiceId": "pNInz6obpgDQGcFmaJgB"
+    "provider": "edge-tts",
+    "model": "uz-UZ-SardorNeural",
+    "settings": {
+      "voice": "uz-UZ-SardorNeural",
+      "rate": "-6%",
+      "pitch": "-10Hz",
+      "volume": "+10%"
+    }
   },
   "def_cross_bobur": {
     "voice": "lawyer",
@@ -240,16 +255,26 @@
     }
   },
   "judge_dismiss": {
-    "hash": "1dc2ffb8925d",
     "voice": "judge",
-    "provider": "elevenlabs",
-    "voiceId": "pNInz6obpgDQGcFmaJgB"
+    "provider": "edge-tts",
+    "model": "uz-UZ-SardorNeural",
+    "settings": {
+      "voice": "uz-UZ-SardorNeural",
+      "rate": "-6%",
+      "pitch": "-10Hz",
+      "volume": "+10%"
+    }
   },
   "judge_def_witness": {
-    "hash": "63a384020bfd",
     "voice": "judge",
-    "provider": "elevenlabs",
-    "voiceId": "pNInz6obpgDQGcFmaJgB"
+    "provider": "edge-tts",
+    "model": "uz-UZ-SardorNeural",
+    "settings": {
+      "voice": "uz-UZ-SardorNeural",
+      "rate": "-6%",
+      "pitch": "-10Hz",
+      "volume": "+10%"
+    }
   },
   "def_call_malika": {
     "voice": "lawyer",
@@ -318,10 +343,15 @@
     }
   },
   "judge_cross_p": {
-    "hash": "c680094bd196",
     "voice": "judge",
-    "provider": "elevenlabs",
-    "voiceId": "pNInz6obpgDQGcFmaJgB"
+    "provider": "edge-tts",
+    "model": "uz-UZ-SardorNeural",
+    "settings": {
+      "voice": "uz-UZ-SardorNeural",
+      "rate": "-6%",
+      "pitch": "-10Hz",
+      "volume": "+10%"
+    }
   },
   "malika_c1": {
     "voice": "malika",
@@ -335,16 +365,26 @@
     }
   },
   "judge_debate_p": {
-    "hash": "2e5d6781c39e",
     "voice": "judge",
-    "provider": "elevenlabs",
-    "voiceId": "pNInz6obpgDQGcFmaJgB"
+    "provider": "edge-tts",
+    "model": "uz-UZ-SardorNeural",
+    "settings": {
+      "voice": "uz-UZ-SardorNeural",
+      "rate": "-6%",
+      "pitch": "-10Hz",
+      "volume": "+10%"
+    }
   },
   "judge_debate_d": {
-    "hash": "2d7790335b99",
     "voice": "judge",
-    "provider": "elevenlabs",
-    "voiceId": "pNInz6obpgDQGcFmaJgB"
+    "provider": "edge-tts",
+    "model": "uz-UZ-SardorNeural",
+    "settings": {
+      "voice": "uz-UZ-SardorNeural",
+      "rate": "-6%",
+      "pitch": "-10Hz",
+      "volume": "+10%"
+    }
   },
   "def_debate": {
     "voice": "lawyer",
@@ -358,16 +398,26 @@
     }
   },
   "judge_closing_p": {
-    "hash": "83dce9976b40",
     "voice": "judge",
-    "provider": "elevenlabs",
-    "voiceId": "pNInz6obpgDQGcFmaJgB"
+    "provider": "edge-tts",
+    "model": "uz-UZ-SardorNeural",
+    "settings": {
+      "voice": "uz-UZ-SardorNeural",
+      "rate": "-6%",
+      "pitch": "-10Hz",
+      "volume": "+10%"
+    }
   },
   "judge_closing_d": {
-    "hash": "3e0f2d90c9bb",
     "voice": "judge",
-    "provider": "elevenlabs",
-    "voiceId": "pNInz6obpgDQGcFmaJgB"
+    "provider": "edge-tts",
+    "model": "uz-UZ-SardorNeural",
+    "settings": {
+      "voice": "uz-UZ-SardorNeural",
+      "rate": "-6%",
+      "pitch": "-10Hz",
+      "volume": "+10%"
+    }
   },
   "def_closing": {
     "voice": "lawyer",
@@ -381,25 +431,48 @@
     }
   },
   "judge_timeup": {
-    "hash": "d37c083a4271",
     "voice": "judge",
-    "provider": "elevenlabs",
-    "voiceId": "pNInz6obpgDQGcFmaJgB"
+    "provider": "edge-tts",
+    "model": "uz-UZ-SardorNeural",
+    "settings": {
+      "voice": "uz-UZ-SardorNeural",
+      "rate": "-6%",
+      "pitch": "-10Hz",
+      "volume": "+10%"
+    }
   },
   "judge_retire": {
     "voice": "judge",
-    "provider": "gemini",
-    "voiceName": "Puck"
+    "provider": "edge-tts",
+    "model": "uz-UZ-SardorNeural",
+    "settings": {
+      "voice": "uz-UZ-SardorNeural",
+      "rate": "-6%",
+      "pitch": "-10Hz",
+      "volume": "+10%"
+    }
   },
   "verdict_d": {
     "voice": "judge",
-    "provider": "gemini",
-    "voiceName": "Puck"
+    "provider": "edge-tts",
+    "model": "uz-UZ-SardorNeural",
+    "settings": {
+      "voice": "uz-UZ-SardorNeural",
+      "rate": "-6%",
+      "pitch": "-10Hz",
+      "volume": "+10%"
+    }
   },
   "judge_close": {
     "voice": "judge",
-    "provider": "gemini",
-    "voiceName": "Puck"
+    "provider": "edge-tts",
+    "model": "uz-UZ-SardorNeural",
+    "settings": {
+      "voice": "uz-UZ-SardorNeural",
+      "rate": "-6%",
+      "pitch": "-10Hz",
+      "volume": "+10%"
+    }
   },
   "clerk_rise2": {
     "voice": "clerk",
@@ -410,6 +483,17 @@
       "rate": "+4%",
       "pitch": "+4Hz",
       "volume": "+20%"
+    }
+  },
+  "verdict_p": {
+    "voice": "judge",
+    "provider": "edge-tts",
+    "model": "uz-UZ-SardorNeural",
+    "settings": {
+      "voice": "uz-UZ-SardorNeural",
+      "rate": "-6%",
+      "pitch": "-10Hz",
+      "volume": "+10%"
     }
   }
 }
