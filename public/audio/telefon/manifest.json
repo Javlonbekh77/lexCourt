@@ -25,9 +25,10 @@
     "durationMs": 9180
   },
   "clerk_rise": {
-    "hash": "749dcf72c66c",
+    "hash": "e298e8948c11",
     "voice": "clerk",
-    "durationMs": 2550
+    "provider": "elevenlabs",
+    "voiceId": "ErXwobaYiN019PkySvjV"
   },
   "judge_sit": {
     "hash": "6264ff7d87db",
@@ -113,28 +114,28 @@
     "voiceId": "pNInz6obpgDQGcFmaJgB"
   },
   "bobur_d1": {
-    "hash": "466936805a9d",
+    "hash": "991b7d53c003",
     "voice": "bobur",
     "provider": "elevenlabs",
-    "voiceId": "ErXwobaYiN019PkySvjV"
+    "voiceId": "pNInz6obpgDQGcFmaJgB"
   },
   "bobur_d2": {
-    "hash": "634cf4c31ac8",
+    "hash": "4905c033ca7c",
     "voice": "bobur",
     "provider": "elevenlabs",
-    "voiceId": "ErXwobaYiN019PkySvjV"
+    "voiceId": "pNInz6obpgDQGcFmaJgB"
   },
   "bobur_d3": {
-    "hash": "2d618f4fc06e",
+    "hash": "84167077fb91",
     "voice": "bobur",
     "provider": "elevenlabs",
-    "voiceId": "ErXwobaYiN019PkySvjV"
+    "voiceId": "pNInz6obpgDQGcFmaJgB"
   },
   "bobur_c1": {
-    "hash": "9447e5cd75b1",
+    "hash": "ec01e2ae03c9",
     "voice": "bobur",
     "provider": "elevenlabs",
-    "voiceId": "ErXwobaYiN019PkySvjV"
+    "voiceId": "pNInz6obpgDQGcFmaJgB"
   },
   "manuel_d1": {
     "hash": "c8e27024250c",
@@ -294,5 +295,11 @@
     "voice": "judge",
     "provider": "gemini",
     "voiceName": "Puck"
+  },
+  "clerk_rise2": {
+    "hash": "169daba29325",
+    "voice": "clerk",
+    "provider": "elevenlabs",
+    "voiceId": "ErXwobaYiN019PkySvjV"
   }
 }
